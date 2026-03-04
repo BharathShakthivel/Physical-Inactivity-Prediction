@@ -1,3 +1,8 @@
+![Python](https://img.shields.io/badge/Python-3.x-blue)
+![Machine Learning](https://img.shields.io/badge/Machine-Learning-orange)
+![XGBoost](https://img.shields.io/badge/XGBoost-Enabled-green)
+![Status](https://img.shields.io/badge/Status-Completed-brightgreen)
+
 🏃 Predictive Modelling of Physical Inactivity in Irish Adults
 📘 MSc Data Analytics Thesis – 2026
 
