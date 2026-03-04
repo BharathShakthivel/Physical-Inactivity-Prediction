@@ -104,14 +104,23 @@ seaborn
 
 📁 Project Structure
 ├── data_preprocessing/
+
 ├── feature_engineering/
+
 ├── model_training/
+
 ├── hyperparameter_tuning/
+
 ├── evaluation/
+
 ├── shap_analysis/
+
 ├── fairness_analysis/
+
 ├── thesis_document/
+
 │   └── Physical_Inactivity_Prediction_Final_Thesis_Document.pdf
+
 └── README.md
 
 📄 Thesis Document
